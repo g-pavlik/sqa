@@ -1,7 +1,7 @@
 {
     "name": "gpawlik/tdd",
     "require": {
-        "phpunit/phpunit": "3.*"
+        "phpunit/phpunit": "8.*"
     },
     "authors": [
         {
